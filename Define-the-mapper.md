@@ -32,7 +32,7 @@ and to generate a writer only use
 interface PersonWriter extends ObjectWriter<Person>{}
 ```
 
-- You are generating a mapper for something that is not a bean, e.g :+1: 
+- You are generating a mapper for something that is not a bean, e.g : 
 `HashMap<String, List<String>>`
 
 in this case you can use the interface style to generate such mappers
