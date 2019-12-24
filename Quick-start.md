@@ -1,3 +1,5 @@
+#Quick start
+
 #Setting up domino-jackson and using it in your project is a very easy process,simplified as Add dependency, Annotate the pojo, and finally use the generated mapper :
 
 ### Dependencies
