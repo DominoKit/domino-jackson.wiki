@@ -8,3 +8,5 @@
 [Supported data types](Supported-types)
 
 [Supported jackson annotations](Supported-jackson-annotation)
+
+[Inheritance](Inheritance)
