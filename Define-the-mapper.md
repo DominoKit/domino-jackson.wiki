@@ -31,3 +31,14 @@ and to generate a writer only use
 @JSONWriter
 interface PersonWriter extends ObjectWriter<Person>{}
 ```
+
+- You are generating a mapper for something that is not a bean, e.g :+1: 
+`HashMap<String, List<String>>`
+
+in this case you can use the interface style to generate such mappers
+
+```java
+@JSONMapper
+interface SomeHashMapMapper extends ObjectMapper<HashMap<String, List<String>>>{}
+```
+this applies to any datatype supported by the lib.  
