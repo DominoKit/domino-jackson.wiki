@@ -83,6 +83,6 @@ public static void main(String[] args) {
                 .write(person);
         //{"firstName":"Ahmad","lastName":"Bawaneh"}
 
-        Person person2=Person_MapperImpl.INSTANCE.read("{\"firstName\":\"Ahmad\",\"lastName\":\"Bawaneh\"}");
+        Person person2 = Person_MapperImpl.INSTANCE.read("{\"firstName\":\"Ahmad\",\"lastName\":\"Bawaneh\"}");
     }
 ```
