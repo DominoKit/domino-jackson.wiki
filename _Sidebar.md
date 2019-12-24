@@ -12,3 +12,5 @@
 [Inheritance](Inheritance)
 
 [Generics](Generics)
+
+[Polymorphism](Polymorphism)
