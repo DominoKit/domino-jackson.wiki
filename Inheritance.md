@@ -43,3 +43,5 @@ public class ChildPojo extends BasePojo {
 ```
 
 the all fields from base class `id` and `name` and the fields from the child class `address` will be included in the (de)serializers.
+
+Inheritance can be as deep as needed.
