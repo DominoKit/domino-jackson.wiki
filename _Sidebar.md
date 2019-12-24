@@ -14,3 +14,5 @@
 [Generics](Generics)
 
 [Polymorphism](Polymorphism)
+
+[Mappers registry](Mappers-registry)
