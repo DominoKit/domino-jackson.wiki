@@ -10,3 +10,5 @@
 [Supported jackson annotations](Supported-jackson-annotation)
 
 [Inheritance](Inheritance)
+
+[Generics](Generics)
