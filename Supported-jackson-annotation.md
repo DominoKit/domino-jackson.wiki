@@ -8,4 +8,4 @@ The list of supported annotations is not final and we add more support gradually
 * `@JsonFormat`
 * `@JsonInclude`
 * `@JsonDeserialize(builder = SomeBuilder.class)`
-* `@JsonPOJOBuilder(buildMethodName = "create"`
+* `@JsonPOJOBuilder(buildMethodName = "create")`
