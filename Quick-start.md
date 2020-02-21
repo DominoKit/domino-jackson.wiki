@@ -33,7 +33,7 @@ Add the following dependencies to your pom file
  </snapshots>
 </repository>
 <repository>
- <id>sonatype-snapshots-repo</id>
+ <id>vertispan-snapshots-repo</id>
  <url>https://repo.vertispan.com/gwt-snapshot/</url>
  <snapshots>
     <enabled>true</enabled>
