@@ -20,12 +20,21 @@ Add the following dependencies to your pom file
 </dependency>
 ```
 
-> Notice this is still a snapshot, in order to use snapshots you need to add the snapshots repository to your maven settings.xml or to your project pom repositories section.
+> Notice this is still a snapshot, in order to use snapshots you need to add the snapshots repositories to your maven settings.xml or to your project pom repositories section.
 
 ```xml
 <repository>
  <id>sonatype-snapshots-repo</id>
  <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+ <snapshots>
+    <enabled>true</enabled>
+    <updatePolicy>always</updatePolicy>
+    <checksumPolicy>fail</checksumPolicy>
+ </snapshots>
+</repository>
+<repository>
+ <id>sonatype-snapshots-repo</id>
+ <url>https://repo.vertispan.com/gwt-snapshot/</url>
  <snapshots>
     <enabled>true</enabled>
     <updatePolicy>always</updatePolicy>
