@@ -10,3 +10,5 @@ The list of supported annotations is not final and we add more support gradually
 * `@JsonDeserialize(builder = SomeBuilder.class)`
 * `@JsonPOJOBuilder(buildMethodName = "create")`
 * `@JsonIdentityInfo` this is a limited support as `@JsonIdentityReference` is not yet supported, but should work for common use cases.
+* `@JsonTypeInfo` partial support, see [Polymorphism](https://github.com/DominoKit/domino-jackson/wiki/Polymorphism)
+* `@JsonSubTypes` 
