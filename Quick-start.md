@@ -6,16 +6,50 @@ Setting up domino-jackson and using it in your project is a very easy process,si
 
 Add the following dependencies to your pom file
 
+**Latest release**
+
 ```xml
 <dependency>
-    <groupId>org.dominokit.jackson</groupId>
-    <artifactId>jackson-apt</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <groupId>org.dominokit</groupId>
+    <artifactId>domino-jackson</artifactId>
+    <version>1.0.0-RC1</version>
 </dependency>
 <dependency>
     <groupId>org.dominokit.jackson</groupId>
-    <artifactId>jackson-apt-processor</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <artifactId>domino-jackson-processor</artifactId>
+    <version>1.0.0-RC1</version>
+    <scope>provided</scope>
+</dependency>
+```
+
+**Development snapshot**
+
+```xml
+<dependency>
+    <groupId>org.dominokit</groupId>
+    <artifactId>domino-jackson</artifactId>
+    <version>HEAD-SNAPSHOT</version>
+</dependency>
+<dependency>
+    <groupId>org.dominokit.jackson</groupId>
+    <artifactId>domino-jackson-processor</artifactId>
+    <version>HEAD-SNAPSHOT</version>
+    <scope>provided</scope>
+</dependency>
+```
+
+**GWT 2.8.2 snapshot**
+
+```xml
+<dependency>
+    <groupId>org.dominokit</groupId>
+    <artifactId>domino-jackson</artifactId>
+    <version>1.0-alpha-gwt2.8.2-SNAPSHOT</version>
+</dependency>
+<dependency>
+    <groupId>org.dominokit.jackson</groupId>
+    <artifactId>domino-jackson-processor</artifactId>
+    <version>1.0-alpha-gwt2.8.2-SNAPSHOT</version>
     <scope>provided</scope>
 </dependency>
 ```
@@ -44,6 +78,14 @@ Add the following dependencies to your pom file
 ```
 
 > If you want to use this library with GWT2.x you will need to add the `inherits` directive to your gwt.xml file
+
+**GWT2.9.0**
+
+```xml
+<inherits name="org.dominokit.jackson.Jackson"/>
+```
+
+**GWT2.8.2**
 
 ```xml
 <inherits name="org.dominokit.jacksonapt.GwtJacksonApt"/>
