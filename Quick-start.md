@@ -15,7 +15,7 @@ Add the following dependencies to your pom file
     <version>1.0.0-RC1</version>
 </dependency>
 <dependency>
-    <groupId>org.dominokit.jackson</groupId>
+    <groupId>org.dominokit</groupId>
     <artifactId>domino-jackson-processor</artifactId>
     <version>1.0.0-RC1</version>
     <scope>provided</scope>
@@ -31,7 +31,7 @@ Add the following dependencies to your pom file
     <version>HEAD-SNAPSHOT</version>
 </dependency>
 <dependency>
-    <groupId>org.dominokit.jackson</groupId>
+    <groupId>org.dominokit</groupId>
     <artifactId>domino-jackson-processor</artifactId>
     <version>HEAD-SNAPSHOT</version>
     <scope>provided</scope>
