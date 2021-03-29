@@ -12,12 +12,12 @@ Add the following dependencies to your pom file
 <dependency>
     <groupId>org.dominokit</groupId>
     <artifactId>domino-jackson</artifactId>
-    <version>1.0.0-RC1</version>
+    <version>1.0.0-RC2</version>
 </dependency>
 <dependency>
     <groupId>org.dominokit</groupId>
     <artifactId>domino-jackson-processor</artifactId>
-    <version>1.0.0-RC1</version>
+    <version>1.0.0-RC2</version>
     <scope>provided</scope>
 </dependency>
 ```
