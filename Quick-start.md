@@ -1,6 +1,6 @@
 # Quick start
 
-Setting up domino-jackson and using it in your project is a very easy process,simplified as Add dependency, Annotate the pojo, and finally use the generated mapper :
+Setting up domino-jackson and using it in your project is a very easy process, simplified as Add dependency, Annotate the POJO, and finally use the generated mapper :
 
 ### Dependencies
 
@@ -12,12 +12,12 @@ Add the following dependencies to your pom file
 <dependency>
     <groupId>org.dominokit</groupId>
     <artifactId>domino-jackson</artifactId>
-    <version>1.0.0-RC2</version>
+    <version>1.0.0-RC3</version>
 </dependency>
 <dependency>
     <groupId>org.dominokit</groupId>
     <artifactId>domino-jackson-processor</artifactId>
-    <version>1.0.0-RC2</version>
+    <version>1.0.0-RC3</version>
     <scope>provided</scope>
 </dependency>
 ```
