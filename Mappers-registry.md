@@ -29,7 +29,7 @@ interface ListOfMapMapper extends ObjectMapper<List<Map<Integer, SimpleBeanObjec
 you get the mappers from the registry like this : 
 
 ```java
-JsonRegistry testJsonRegistry = TestJsonRegistry.getInstance();
+JsonRegistry testJsonRegistry = SomeNameJsonRegistry.getInstance();
 
 testJsonRegistry.getMapper(TypeToken.of(Person.class));
 
